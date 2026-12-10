@@ -2,9 +2,9 @@ gametitle=The Lord of the Rings - The Return of the King (USA) [SLUS-20770] [4CE
 
 [No-Clip (Toggle L3+R3, Fly L2/L1+L2)]
 author=Antigravity
-description=Press L3+R3 (or fallback SELECT+L2+R2) to toggle No-Clip ON/OFF with a chime. While ON: walk through walls, invisible barriers, enemies, and camera boundaries; camera automatically tracks you past spline limits; hold L2 to fly UP, hold L1+L2 to fly DOWN (hold R1 or R2 while flying for fast speed; R1/R2 alone never move you vertically). Toggle OFF to restore normal physics and camera.
+description=Press L3+R3 (or fallback SELECT+L2+R2) to toggle No-Clip ON/OFF with a chime. While ON: walk through walls, invisible barriers, enemies, and camera boundaries; camera automatically tracks you past spline limits; press R1 to snap the camera behind your character facing the direction they look (and stay locked there); hold L2 to fly UP, hold L1+L2 to fly DOWN (hold R1 or R2 while flying for fast speed). Toggle OFF to restore normal physics and camera.
 
-// --- No-Clip Code Cave (0x000FF040..0x000FF2B0; state at 0x000FF000..0x000FF02B) ---
+// --- No-Clip Code Cave (0x000FF040..0x000FF2F0; state at 0x000FF000..0x000FF02B) ---
 patch=1,EE,200FF040,extended,3C0A0010
 patch=1,EE,200FF044,extended,978B10B0
 patch=1,EE,200FF048,extended,3168C000
@@ -109,10 +109,10 @@ patch=1,EE,200FF1D0,extended,0806C22A
 patch=1,EE,200FF1D4,extended,00000000
 patch=1,EE,200FF1D8,extended,3C0A0010
 patch=1,EE,200FF1DC,extended,8D42F000
-patch=1,EE,200FF1E0,extended,1040002F
+patch=1,EE,200FF1E0,extended,1040003F
 patch=1,EE,200FF1E4,extended,00000000
 patch=1,EE,200FF1E8,extended,8F884638
-patch=1,EE,200FF1EC,extended,1100002C
+patch=1,EE,200FF1EC,extended,1100003C
 patch=1,EE,200FF1F0,extended,00000000
 patch=1,EE,200FF1F4,extended,8D42F00C
 patch=1,EE,200FF1F8,extended,10400004
@@ -135,33 +135,49 @@ patch=1,EE,200FF238,extended,E540F028
 patch=1,EE,200FF23C,extended,24020001
 patch=1,EE,200FF240,extended,AD42F00C
 patch=1,EE,200FF244,extended,AD48F010
-patch=1,EE,200FF248,extended,C5000030
-patch=1,EE,200FF24C,extended,C541F020
-patch=1,EE,200FF250,extended,E4C00000
-patch=1,EE,200FF254,extended,46010000
-patch=1,EE,200FF258,extended,E4A00000
-patch=1,EE,200FF25C,extended,C5000034
-patch=1,EE,200FF260,extended,C541F024
-patch=1,EE,200FF264,extended,3C093F99
-patch=1,EE,200FF268,extended,3529999A
-patch=1,EE,200FF26C,extended,44891000
-patch=1,EE,200FF270,extended,00000000
-patch=1,EE,200FF274,extended,46020080
-patch=1,EE,200FF278,extended,E4C20004
-patch=1,EE,200FF27C,extended,46010000
-patch=1,EE,200FF280,extended,E4A00004
-patch=1,EE,200FF284,extended,C5000038
-patch=1,EE,200FF288,extended,C541F028
-patch=1,EE,200FF28C,extended,E4C00008
-patch=1,EE,200FF290,extended,46010000
-patch=1,EE,200FF294,extended,E4A00008
-patch=1,EE,200FF298,extended,10000002
-patch=1,EE,200FF29C,extended,00000000
-patch=1,EE,200FF2A0,extended,AD40F00C
-patch=1,EE,200FF2A4,extended,0C051860
-patch=1,EE,200FF2A8,extended,26070020
-patch=1,EE,200FF2AC,extended,0805B6ED
+patch=1,EE,200FF248,extended,978910B0
+patch=1,EE,200FF24C,extended,31220024
+patch=1,EE,200FF250,extended,24030020
+patch=1,EE,200FF254,extended,1443000C
+patch=1,EE,200FF258,extended,00000000
+patch=1,EE,200FF25C,extended,3C09C0D0
+patch=1,EE,200FF260,extended,44891000
+patch=1,EE,200FF264,extended,3C094026
+patch=1,EE,200FF268,extended,35296666
+patch=1,EE,200FF26C,extended,C5000020
+patch=1,EE,200FF270,extended,46020002
+patch=1,EE,200FF274,extended,E540F020
+patch=1,EE,200FF278,extended,AD49F024
+patch=1,EE,200FF27C,extended,C5000028
+patch=1,EE,200FF280,extended,46020002
+patch=1,EE,200FF284,extended,E540F028
+patch=1,EE,200FF288,extended,C5000030
+patch=1,EE,200FF28C,extended,C541F020
+patch=1,EE,200FF290,extended,E4C00000
+patch=1,EE,200FF294,extended,46010000
+patch=1,EE,200FF298,extended,E4A00000
+patch=1,EE,200FF29C,extended,C5000034
+patch=1,EE,200FF2A0,extended,C541F024
+patch=1,EE,200FF2A4,extended,3C093FB3
+patch=1,EE,200FF2A8,extended,35293333
+patch=1,EE,200FF2AC,extended,44891000
 patch=1,EE,200FF2B0,extended,00000000
+patch=1,EE,200FF2B4,extended,46020080
+patch=1,EE,200FF2B8,extended,E4C20004
+patch=1,EE,200FF2BC,extended,46010000
+patch=1,EE,200FF2C0,extended,E4A00004
+patch=1,EE,200FF2C4,extended,C5000038
+patch=1,EE,200FF2C8,extended,C541F028
+patch=1,EE,200FF2CC,extended,E4C00008
+patch=1,EE,200FF2D0,extended,46010000
+patch=1,EE,200FF2D4,extended,E4A00008
+patch=1,EE,200FF2D8,extended,10000002
+patch=1,EE,200FF2DC,extended,00000000
+patch=1,EE,200FF2E0,extended,AD40F00C
+patch=1,EE,200FF2E4,extended,0C051860
+patch=1,EE,200FF2E8,extended,26070020
+patch=1,EE,200FF2EC,extended,0805B6ED
+patch=1,EE,200FF2F0,extended,00000000
 
 // --- No-Clip Main ELF Hooks ---
 // Per-frame No-Clip toggle (L3+R3 or SELECT+L2+R2) @ 0x00142D80 -> 0x000FF040
@@ -184,104 +200,104 @@ patch=1,EE,2016DBB0,extended,00000000
 author=Antigravity
 description=Enables built-in global invulnerability (blocks all player damage), locks Player 1 and Player 2 health to maximum every frame, and grants infinite arrows/missiles.
 
-// --- God Mode Code Cave (0x000FF300..0x000FF360) ---
-patch=1,EE,200FF300,extended,27884638
-patch=1,EE,200FF304,extended,24090002
-patch=1,EE,200FF308,extended,8D0A0000
-patch=1,EE,200FF30C,extended,1140000E
-patch=1,EE,200FF310,extended,00000000
-patch=1,EE,200FF314,extended,8D420090
-patch=1,EE,200FF318,extended,1840000B
-patch=1,EE,200FF31C,extended,00000000
-patch=1,EE,200FF320,extended,91420634
-patch=1,EE,200FF324,extended,3442000C
-patch=1,EE,200FF328,extended,A1420634
-patch=1,EE,200FF32C,extended,8D4300D0
-patch=1,EE,200FF330,extended,10600005
-patch=1,EE,200FF334,extended,00000000
-patch=1,EE,200FF338,extended,84620048
-patch=1,EE,200FF33C,extended,18400002
-patch=1,EE,200FF340,extended,00000000
-patch=1,EE,200FF344,extended,AD420090
-patch=1,EE,200FF348,extended,2529FFFF
-patch=1,EE,200FF34C,extended,1520FFEE
-patch=1,EE,200FF350,extended,25080004
-patch=1,EE,200FF354,extended,0C09DAF0
-patch=1,EE,200FF358,extended,00000000
-patch=1,EE,200FF35C,extended,08096ACA
-patch=1,EE,200FF360,extended,00000000
+// --- God Mode Code Cave (0x000FF340..0x000FF3A0) ---
+patch=1,EE,200FF340,extended,27884638
+patch=1,EE,200FF344,extended,24090002
+patch=1,EE,200FF348,extended,8D0A0000
+patch=1,EE,200FF34C,extended,1140000E
+patch=1,EE,200FF350,extended,00000000
+patch=1,EE,200FF354,extended,8D420090
+patch=1,EE,200FF358,extended,1840000B
+patch=1,EE,200FF35C,extended,00000000
+patch=1,EE,200FF360,extended,91420634
+patch=1,EE,200FF364,extended,3442000C
+patch=1,EE,200FF368,extended,A1420634
+patch=1,EE,200FF36C,extended,8D4300D0
+patch=1,EE,200FF370,extended,10600005
+patch=1,EE,200FF374,extended,00000000
+patch=1,EE,200FF378,extended,84620048
+patch=1,EE,200FF37C,extended,18400002
+patch=1,EE,200FF380,extended,00000000
+patch=1,EE,200FF384,extended,AD420090
+patch=1,EE,200FF388,extended,2529FFFF
+patch=1,EE,200FF38C,extended,1520FFEE
+patch=1,EE,200FF390,extended,25080004
+patch=1,EE,200FF394,extended,0C09DAF0
+patch=1,EE,200FF398,extended,00000000
+patch=1,EE,200FF39C,extended,08096ACA
+patch=1,EE,200FF3A0,extended,00000000
 
 // --- God Mode Hooks ---
 // Built-in Global Invulnerability check @ 0x00245264 -> return 1
 patch=1,EE,20245264,extended,24020001
-// Per-frame Max HP & Infinite Missiles @ 0x0025AB20 -> 0x000FF300
-patch=1,EE,2025AB20,extended,0803FCC0
+// Per-frame Max HP & Infinite Missiles @ 0x0025AB20 -> 0x000FF340
+patch=1,EE,2025AB20,extended,0803FCD0
 patch=1,EE,2025AB24,extended,00000000
 
 [One-Hit Kill (Enemies)]
 author=Antigravity
 description=Any damaging hit dealt by a player immediately drops the enemy's HP to 0 (with normal death animations, XP, combo rating, and kill credit intact). Allies hit by enemies are not affected.
 
-// --- One-Hit Kill Code Cave (0x000FF3A0..0x000FF3D8) ---
-patch=1,EE,200FF3A0,extended,8463004C
-patch=1,EE,200FF3A4,extended,1860000A
-patch=1,EE,200FF3A8,extended,00000000
-patch=1,EE,200FF3AC,extended,10C00008
-patch=1,EE,200FF3B0,extended,00000000
-patch=1,EE,200FF3B4,extended,84C1007A
-patch=1,EE,200FF3B8,extended,24080063
-patch=1,EE,200FF3BC,extended,14280004
-patch=1,EE,200FF3C0,extended,00000000
-patch=1,EE,200FF3C4,extended,00001021
-patch=1,EE,200FF3C8,extended,080663B0
-patch=1,EE,200FF3CC,extended,00000000
-patch=1,EE,200FF3D0,extended,00431023
-patch=1,EE,200FF3D4,extended,080663B0
-patch=1,EE,200FF3D8,extended,00000000
+// --- One-Hit Kill Code Cave (0x000FF3E0..0x000FF418) ---
+patch=1,EE,200FF3E0,extended,8463004C
+patch=1,EE,200FF3E4,extended,1860000A
+patch=1,EE,200FF3E8,extended,00000000
+patch=1,EE,200FF3EC,extended,10C00008
+patch=1,EE,200FF3F0,extended,00000000
+patch=1,EE,200FF3F4,extended,84C1007A
+patch=1,EE,200FF3F8,extended,24080063
+patch=1,EE,200FF3FC,extended,14280004
+patch=1,EE,200FF400,extended,00000000
+patch=1,EE,200FF404,extended,00001021
+patch=1,EE,200FF408,extended,080663B0
+patch=1,EE,200FF40C,extended,00000000
+patch=1,EE,200FF410,extended,00431023
+patch=1,EE,200FF414,extended,080663B0
+patch=1,EE,200FF418,extended,00000000
 
 // --- One-Hit Kill Hook ---
-// ApplyDamage non-player branch @ 0x00198EB8 -> 0x000FF3A0
-patch=1,EE,20198EB8,extended,0803FCE8
+// ApplyDamage non-player branch @ 0x00198EB8 -> 0x000FF3E0
+patch=1,EE,20198EB8,extended,0803FCF8
 patch=1,EE,20198EBC,extended,00000000
 
 [Instant Level Complete (Press SELECT+L1+R1)]
 author=Antigravity
 description=Press SELECT+L1+R1 during any level to play a confirm chime and immediately trigger the official Win Level sequence, awarding mission completion and unlocking the next area.
 
-// --- Instant Level Complete Code Cave (0x000FF400..0x000FF470; debounce at 0x000FF008) ---
-patch=1,EE,200FF400,extended,3C0A0010
-patch=1,EE,200FF404,extended,978810B0
-patch=1,EE,200FF408,extended,3102002A
-patch=1,EE,200FF40C,extended,2403002A
-patch=1,EE,200FF410,extended,14430013
-patch=1,EE,200FF414,extended,00000000
-patch=1,EE,200FF418,extended,8D42F008
-patch=1,EE,200FF41C,extended,14400011
-patch=1,EE,200FF420,extended,00000000
-patch=1,EE,200FF424,extended,24020001
-patch=1,EE,200FF428,extended,AD42F008
-patch=1,EE,200FF42C,extended,8F894638
-patch=1,EE,200FF430,extended,1120000C
-patch=1,EE,200FF434,extended,00000000
-patch=1,EE,200FF438,extended,24040002
-patch=1,EE,200FF43C,extended,24050002
-patch=1,EE,200FF440,extended,0C060554
-patch=1,EE,200FF444,extended,240600FF
-patch=1,EE,200FF448,extended,0C07DCEC
-patch=1,EE,200FF44C,extended,00002021
-patch=1,EE,200FF450,extended,0C07D82C
-patch=1,EE,200FF454,extended,00002021
-patch=1,EE,200FF458,extended,10000002
-patch=1,EE,200FF45C,extended,00000000
-patch=1,EE,200FF460,extended,AD40F008
-patch=1,EE,200FF464,extended,0C079120
-patch=1,EE,200FF468,extended,00000000
-patch=1,EE,200FF46C,extended,08096ACC
-patch=1,EE,200FF470,extended,00000000
+// --- Instant Level Complete Code Cave (0x000FF440..0x000FF4B0; debounce at 0x000FF008) ---
+patch=1,EE,200FF440,extended,3C0A0010
+patch=1,EE,200FF444,extended,978810B0
+patch=1,EE,200FF448,extended,3102002A
+patch=1,EE,200FF44C,extended,2403002A
+patch=1,EE,200FF450,extended,14430013
+patch=1,EE,200FF454,extended,00000000
+patch=1,EE,200FF458,extended,8D42F008
+patch=1,EE,200FF45C,extended,14400011
+patch=1,EE,200FF460,extended,00000000
+patch=1,EE,200FF464,extended,24020001
+patch=1,EE,200FF468,extended,AD42F008
+patch=1,EE,200FF46C,extended,8F894638
+patch=1,EE,200FF470,extended,1120000C
+patch=1,EE,200FF474,extended,00000000
+patch=1,EE,200FF478,extended,24040002
+patch=1,EE,200FF47C,extended,24050002
+patch=1,EE,200FF480,extended,0C060554
+patch=1,EE,200FF484,extended,240600FF
+patch=1,EE,200FF488,extended,0C07DCEC
+patch=1,EE,200FF48C,extended,00002021
+patch=1,EE,200FF490,extended,0C07D82C
+patch=1,EE,200FF494,extended,00002021
+patch=1,EE,200FF498,extended,10000002
+patch=1,EE,200FF49C,extended,00000000
+patch=1,EE,200FF4A0,extended,AD40F008
+patch=1,EE,200FF4A4,extended,0C079120
+patch=1,EE,200FF4A8,extended,00000000
+patch=1,EE,200FF4AC,extended,08096ACC
+patch=1,EE,200FF4B0,extended,00000000
 
 // --- Instant Level Complete Hook ---
-// Per-frame Win Level hotkey @ 0x0025AB28 -> 0x000FF400
-patch=1,EE,2025AB28,extended,0803FD00
+// Per-frame Win Level hotkey @ 0x0025AB28 -> 0x000FF440
+patch=1,EE,2025AB28,extended,0803FD10
 patch=1,EE,2025AB2C,extended,00000000
 
 [Unlock All Levels & Characters]

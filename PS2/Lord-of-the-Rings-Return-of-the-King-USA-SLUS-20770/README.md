@@ -35,10 +35,11 @@ Lets you explore anywhere out of bounds across Helm's Deep, Minas Tirith, Pelenn
 - **Auto-Follow Camera:** While No-Clip is ON, the camera detaches from the level's fixed spline rail and automatically follows your character at your current viewing angle so you never walk off-screen out of bounds. Turning No-Clip OFF smoothly returns to the normal camera.
 - **Controls:**
   - **`L3 + R3`** *(or fallback **`SELECT + L2 + R2`**)* — Toggle No-Clip **ON / OFF** (plays an in-game confirm chime).
+  - **Press / Hold `R1`** *(while not holding `L2`)* — Align the camera behind your character facing the direction they are looking, and **keep it facing that direction** as you move or fly (hold `R1` while turning to orbit behind your character, then release to lock the angle).
   - **Hold `L2`** — Fly **UP**.
   - **Hold `L1 + L2`** — Fly **DOWN**.
   - **Hold `R1` or `R2` while flying** (`L2` / `L1 + L2`) — Fast vertical fly speed (3×).
-  - **Hold `R1` or `R2` alone** — Normal gameplay (never moves you vertically).
+  - **Hold `R2` alone** — Normal gameplay (never moves you vertically).
 
 ### 2. God Mode (`God Mode (Infinite HP & Missiles)`)
 - Activates the game's built-in global invulnerability (blocks all player damage).

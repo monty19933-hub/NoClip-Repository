@@ -4,38 +4,38 @@ gametitle=The Lord of the Rings - The Return of the King (USA) [SLUS-20770] [4CE
 author=Antigravity
 description=Press SELECT+L1+R1 during any level to play a confirm chime and immediately trigger the official Win Level sequence, awarding mission completion and unlocking the next area.
 
-// --- Instant Level Complete Code Cave (0x000FF400..0x000FF470; debounce at 0x000FF008) ---
-patch=1,EE,200FF400,extended,3C0A0010
-patch=1,EE,200FF404,extended,978810B0
-patch=1,EE,200FF408,extended,3102002A
-patch=1,EE,200FF40C,extended,2403002A
-patch=1,EE,200FF410,extended,14430013
-patch=1,EE,200FF414,extended,00000000
-patch=1,EE,200FF418,extended,8D42F008
-patch=1,EE,200FF41C,extended,14400011
-patch=1,EE,200FF420,extended,00000000
-patch=1,EE,200FF424,extended,24020001
-patch=1,EE,200FF428,extended,AD42F008
-patch=1,EE,200FF42C,extended,8F894638
-patch=1,EE,200FF430,extended,1120000C
-patch=1,EE,200FF434,extended,00000000
-patch=1,EE,200FF438,extended,24040002
-patch=1,EE,200FF43C,extended,24050002
-patch=1,EE,200FF440,extended,0C060554
-patch=1,EE,200FF444,extended,240600FF
-patch=1,EE,200FF448,extended,0C07DCEC
-patch=1,EE,200FF44C,extended,00002021
-patch=1,EE,200FF450,extended,0C07D82C
-patch=1,EE,200FF454,extended,00002021
-patch=1,EE,200FF458,extended,10000002
-patch=1,EE,200FF45C,extended,00000000
-patch=1,EE,200FF460,extended,AD40F008
-patch=1,EE,200FF464,extended,0C079120
-patch=1,EE,200FF468,extended,00000000
-patch=1,EE,200FF46C,extended,08096ACC
-patch=1,EE,200FF470,extended,00000000
+// --- Instant Level Complete Code Cave (0x000FF440..0x000FF4B0; debounce at 0x000FF008) ---
+patch=1,EE,200FF440,extended,3C0A0010
+patch=1,EE,200FF444,extended,978810B0
+patch=1,EE,200FF448,extended,3102002A
+patch=1,EE,200FF44C,extended,2403002A
+patch=1,EE,200FF450,extended,14430013
+patch=1,EE,200FF454,extended,00000000
+patch=1,EE,200FF458,extended,8D42F008
+patch=1,EE,200FF45C,extended,14400011
+patch=1,EE,200FF460,extended,00000000
+patch=1,EE,200FF464,extended,24020001
+patch=1,EE,200FF468,extended,AD42F008
+patch=1,EE,200FF46C,extended,8F894638
+patch=1,EE,200FF470,extended,1120000C
+patch=1,EE,200FF474,extended,00000000
+patch=1,EE,200FF478,extended,24040002
+patch=1,EE,200FF47C,extended,24050002
+patch=1,EE,200FF480,extended,0C060554
+patch=1,EE,200FF484,extended,240600FF
+patch=1,EE,200FF488,extended,0C07DCEC
+patch=1,EE,200FF48C,extended,00002021
+patch=1,EE,200FF490,extended,0C07D82C
+patch=1,EE,200FF494,extended,00002021
+patch=1,EE,200FF498,extended,10000002
+patch=1,EE,200FF49C,extended,00000000
+patch=1,EE,200FF4A0,extended,AD40F008
+patch=1,EE,200FF4A4,extended,0C079120
+patch=1,EE,200FF4A8,extended,00000000
+patch=1,EE,200FF4AC,extended,08096ACC
+patch=1,EE,200FF4B0,extended,00000000
 
 // --- Instant Level Complete Hook ---
-// Per-frame Win Level hotkey @ 0x0025AB28 -> 0x000FF400
-patch=1,EE,2025AB28,extended,0803FD00
+// Per-frame Win Level hotkey @ 0x0025AB28 -> 0x000FF440
+patch=1,EE,2025AB28,extended,0803FD10
 patch=1,EE,2025AB2C,extended,00000000
