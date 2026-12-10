@@ -1,0 +1,45 @@
+gametitle=Harry Potter and the Chamber of Secrets (USA) [SLUS-20576]
+// PCSX2 ELF CRC: C5473413
+
+[God Mode (Infinite Health & Invulnerability)]
+author=Antigravity
+description=Harry takes zero damage from enemies, spells, falls, or hazards, cannot die, and keeps full health at all times.
+patch=1,EE,200FF400,extended,8C890264
+patch=1,EE,200FF404,extended,11200002
+patch=1,EE,200FF408,extended,00000000
+patch=1,EE,200FF40C,extended,AC890260
+patch=1,EE,200FF410,extended,8CA80000
+patch=1,EE,200FF414,extended,05010003
+patch=1,EE,200FF418,extended,00000000
+patch=1,EE,200FF41C,extended,03E00008
+patch=1,EE,200FF420,extended,C4800260
+patch=1,EE,200FF424,extended,44800800
+patch=1,EE,200FF428,extended,080B01D0
+patch=1,EE,200FF42C,extended,27BDFFD0
+patch=1,EE,200FF440,extended,8C880264
+patch=1,EE,200FF444,extended,11000002
+patch=1,EE,200FF448,extended,00000000
+patch=1,EE,200FF44C,extended,C48C0264
+patch=1,EE,200FF450,extended,27BDFFD0
+patch=1,EE,200FF454,extended,080B01B8
+patch=1,EE,200FF458,extended,7FB00000
+patch=1,EE,200FF480,extended,3C080054
+patch=1,EE,200FF484,extended,8D087590
+patch=1,EE,200FF488,extended,14880008
+patch=1,EE,200FF48C,extended,00000000
+patch=1,EE,200FF490,extended,8C890264
+patch=1,EE,200FF494,extended,11200002
+patch=1,EE,200FF498,extended,00000000
+patch=1,EE,200FF49C,extended,AC890260
+patch=1,EE,200FF4A0,extended,AC800268
+patch=1,EE,200FF4A4,extended,03E00008
+patch=1,EE,200FF4A8,extended,00000000
+patch=1,EE,200FF4AC,extended,27BDFFE0
+patch=1,EE,200FF4B0,extended,080D4D02
+patch=1,EE,200FF4B4,extended,7FB00000
+patch=1,EE,202C0738,extended,0803FD00
+patch=1,EE,202C073C,extended,00000000
+patch=1,EE,202C06D8,extended,0803FD10
+patch=1,EE,202C06DC,extended,00000000
+patch=1,EE,20353400,extended,0803FD20
+patch=1,EE,20353404,extended,00000000

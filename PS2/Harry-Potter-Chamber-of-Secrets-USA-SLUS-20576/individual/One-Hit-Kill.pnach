@@ -1,0 +1,21 @@
+gametitle=Harry Potter and the Chamber of Secrets (USA) [SLUS-20576]
+// PCSX2 ELF CRC: C5473413
+
+[One-Hit Kill (Enemies & Duelists)]
+author=Antigravity
+description=Any damaging spell or hit from Harry instantly defeats enemies and duel opponents in a single hit without affecting Harry.
+patch=1,EE,200FF500,extended,C6200000
+patch=1,EE,200FF504,extended,8E280000
+patch=1,EE,200FF508,extended,05010008
+patch=1,EE,200FF50C,extended,00000000
+patch=1,EE,200FF510,extended,3C090054
+patch=1,EE,200FF514,extended,8D297590
+patch=1,EE,200FF518,extended,12090004
+patch=1,EE,200FF51C,extended,00000000
+patch=1,EE,200FF520,extended,3C0AC7C3
+patch=1,EE,200FF524,extended,354A4F80
+patch=1,EE,200FF528,extended,448A0000
+patch=1,EE,200FF52C,extended,080D4CC0
+patch=1,EE,200FF530,extended,4600A000
+patch=1,EE,203532F8,extended,0803FD40
+patch=1,EE,203532FC,extended,00000000

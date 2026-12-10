@@ -12,6 +12,7 @@ A curated collection of custom **No-Clip**, out-of-bounds exploration, and utili
 | :--- | :--- | :--- | :--- | :--- |
 | **Monster Hunter** | USA (`SLUS-20896`, CRC `0EF16A99`) | No-Clip (Toggle & Fly), Go To Town Offline (Minegarde), God Mode, One-Hit Kill, Instant Quest Complete | [Guide & Individual Files](PS2/Monster-Hunter-USA-SLUS-20896/README.md) | [Download `SLUS-20896_0EF16A99.pnach`](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Monster-Hunter-USA-SLUS-20896/SLUS-20896_0EF16A99.pnach) |
 | **The Lord of the Rings: The Return of the King** | USA (`SLUS-20770`, CRC `4CE187F6`) | No-Clip (Toggle, Fly & Auto-Follow Camera), God Mode, One-Hit Kill, Instant Level Complete, Unlock All Levels & Characters | [Guide & Individual Files](PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/README.md) | [Download `SLUS-20770_4CE187F6.pnach`](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/SLUS-20770_4CE187F6.pnach) |
+| **Harry Potter and the Chamber of Secrets** | USA (`SLUS-20576`, CRC `C5473413`) | No-Clip (Toggle & Fly), God Mode, One-Hit Kill | [Guide & Individual Files](PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/README.md) | [Download `SLUS-20576_C5473413.pnach`](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/SLUS-20576_C5473413.pnach) |
 
 ---
 
@@ -44,3 +45,16 @@ Full guide: **[Monster Hunter (USA) Guide](PS2/Monster-Hunter-USA-SLUS-20896/REA
 | **Unlock All Levels & Characters** | Activates built-in `-unlockall` so every mission & character is unlocked immediately | Always active when enabled | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/Unlock-All-Levels-And-Characters.pnach) |
 
 Full guide: **[The Lord of the Rings: The Return of the King (USA) Guide](PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/README.md)**
+
+---
+
+### Harry Potter and the Chamber of Secrets (USA) — PS2 / PCSX2 (`SLUS-20576` / `C5473413`)
+
+| Cheat / Mod | What It Does | Controls | Download |
+| :--- | :--- | :--- | :--- |
+| **All-in-One Pack** *(Recommended)* | All 3 cheats in one file — toggle each one individually inside PCSX2's Cheats menu | See below | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/SLUS-20576_C5473413.pnach) |
+| **No-Clip (Toggle & Fly)** | Disables walls, floors, barriers, gravity, and camera wall collision (no screen or control inversion) with free vertical flight | `L3+R3` (or `SELECT+R3`) toggle · `L2` fly up · `L1+L2` fly down · `R1`/`R2` fast fly | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/individual/No-Clip.pnach) |
+| **God Mode (Infinite Health & Invulnerability)** | Harry takes zero damage from enemies, spells, falls, or hazards, cannot die, and keeps full HP at all times | Always active when enabled | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/individual/God-Mode.pnach) |
+| **One-Hit Kill (Enemies & Duelists)** | Any damaging hit from Harry instantly defeats enemies and duel opponents in one hit (Harry stays safe) | Always active when enabled | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/individual/One-Hit-Kill.pnach) |
+
+Full guide: **[Harry Potter and the Chamber of Secrets (USA) Guide](PS2/Harry-Potter-Chamber-of-Secrets-USA-SLUS-20576/README.md)**
