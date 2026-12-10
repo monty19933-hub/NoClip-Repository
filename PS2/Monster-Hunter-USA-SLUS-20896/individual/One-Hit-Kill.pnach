@@ -1,0 +1,33 @@
+gametitle=Monster Hunter (USA) [SLUS-20896] [0EF16A99]
+
+[One-Hit Kill (Monsters)]
+author=Antigravity
+description=Any damaging hit immediately drops any monster's HP to 0 (with normal death animations, carves, kill credit, and scripted boss HP=1 safeguards intact). Only patches the Quest Overlay while on a quest.
+
+// --- One-Hit Kill Code Cave (0x000FF4C0..0x000FF508) ---
+patch=1,EE,200FF4C0,extended,1860000E
+patch=1,EE,200FF4C4,extended,00000000
+patch=1,EE,200FF4C8,extended,3C010040
+patch=1,EE,200FF4CC,extended,34217720
+patch=1,EE,200FF4D0,extended,0241082B
+patch=1,EE,200FF4D4,extended,14200006
+patch=1,EE,200FF4D8,extended,00000000
+patch=1,EE,200FF4DC,extended,3C010040
+patch=1,EE,200FF4E0,extended,34219F20
+patch=1,EE,200FF4E4,extended,0241082B
+patch=1,EE,200FF4E8,extended,14200004
+patch=1,EE,200FF4EC,extended,00000000
+patch=1,EE,200FF4F0,extended,00001021
+patch=1,EE,200FF4F4,extended,0817F263
+patch=1,EE,200FF4F8,extended,00000000
+patch=1,EE,200FF4FC,extended,00831823
+patch=1,EE,200FF500,extended,00431021
+patch=1,EE,200FF504,extended,0817F263
+patch=1,EE,200FF508,extended,00000000
+
+// --- One-Hit Kill Quest Overlay Hook ---
+// Quest Overlay monster damage @ 0x005FC984 -> 0x000FF4C0 (guarded by unmodified 0x005FC978 == 0x86440302)
+patch=1,EE,E0030302,extended,005FC978
+patch=1,EE,E0028644,extended,005FC97A
+patch=1,EE,205FC984,extended,0803FD30
+patch=1,EE,205FC988,extended,00000000

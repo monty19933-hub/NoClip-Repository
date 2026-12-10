@@ -1,0 +1,91 @@
+gametitle=Monster Hunter (USA) [SLUS-20896] [0EF16A99]
+
+[Go To Town Offline (Minegarde)]
+author=Antigravity
+description=Enables 'Go To Town' (Town Mode) completely offline without DNAS or a network server. Select Town Mode after loading your save to spawn directly into Minegarde Town (Gate, Marketplace, Tavern, Guest House). Play Offline still loads Kokoto Village normally.
+
+// --- Offline Town Code Cave (0x000FF240..0x000FF360; want_town at 0x000FF008) ---
+patch=1,EE,200FF240,extended,92020015
+patch=1,EE,200FF244,extended,2C420001
+patch=1,EE,200FF248,extended,3C010010
+patch=1,EE,200FF24C,extended,AC22F008
+patch=1,EE,200FF250,extended,08087448
+patch=1,EE,200FF254,extended,00000000
+patch=1,EE,200FF258,extended,92020015
+patch=1,EE,200FF25C,extended,2C420001
+patch=1,EE,200FF260,extended,3C010010
+patch=1,EE,200FF264,extended,AC22F008
+patch=1,EE,200FF268,extended,08087466
+patch=1,EE,200FF26C,extended,00000000
+patch=1,EE,200FF270,extended,3C080061
+patch=1,EE,200FF274,extended,3C010010
+patch=1,EE,200FF278,extended,8C22F008
+patch=1,EE,200FF27C,extended,10400018
+patch=1,EE,200FF280,extended,00000000
+patch=1,EE,200FF284,extended,3C09005F
+patch=1,EE,200FF288,extended,AD20F088
+patch=1,EE,200FF28C,extended,3C092402
+patch=1,EE,200FF290,extended,3529004C
+patch=1,EE,200FF294,extended,AD09E2F8
+patch=1,EE,200FF298,extended,AD00E37C
+patch=1,EE,200FF29C,extended,3C091000
+patch=1,EE,200FF2A0,extended,35290004
+patch=1,EE,200FF2A4,extended,AD09E62C
+patch=1,EE,200FF2A8,extended,AD00E660
+patch=1,EE,200FF2AC,extended,3C091000
+patch=1,EE,200FF2B0,extended,35290006
+patch=1,EE,200FF2B4,extended,AD09E88C
+patch=1,EE,200FF2B8,extended,AD09EB14
+patch=1,EE,200FF2BC,extended,3C091000
+patch=1,EE,200FF2C0,extended,35290016
+patch=1,EE,200FF2C4,extended,AD09E8BC
+patch=1,EE,200FF2C8,extended,AD00E9E4
+patch=1,EE,200FF2CC,extended,3C091000
+patch=1,EE,200FF2D0,extended,35290005
+patch=1,EE,200FF2D4,extended,AD09EBB8
+patch=1,EE,200FF2D8,extended,1000001E
+patch=1,EE,200FF2DC,extended,00000000
+patch=1,EE,200FF2E0,extended,3C09005F
+patch=1,EE,200FF2E4,extended,3C041040
+patch=1,EE,200FF2E8,extended,34840017
+patch=1,EE,200FF2EC,extended,AD24F088
+patch=1,EE,200FF2F0,extended,3C092402
+patch=1,EE,200FF2F4,extended,35290057
+patch=1,EE,200FF2F8,extended,AD09E2F8
+patch=1,EE,200FF2FC,extended,3C09A023
+patch=1,EE,200FF300,extended,352966B0
+patch=1,EE,200FF304,extended,AD09E37C
+patch=1,EE,200FF308,extended,AD09E9E4
+patch=1,EE,200FF30C,extended,3C091043
+patch=1,EE,200FF310,extended,35290004
+patch=1,EE,200FF314,extended,AD09E62C
+patch=1,EE,200FF318,extended,3C091443
+patch=1,EE,200FF31C,extended,35290005
+patch=1,EE,200FF320,extended,AD09E660
+patch=1,EE,200FF324,extended,3C091440
+patch=1,EE,200FF328,extended,35290006
+patch=1,EE,200FF32C,extended,AD09E88C
+patch=1,EE,200FF330,extended,3C091440
+patch=1,EE,200FF334,extended,35290016
+patch=1,EE,200FF338,extended,AD09E8BC
+patch=1,EE,200FF33C,extended,3C091483
+patch=1,EE,200FF340,extended,35290006
+patch=1,EE,200FF344,extended,AD09EB14
+patch=1,EE,200FF348,extended,3C091440
+patch=1,EE,200FF34C,extended,35290005
+patch=1,EE,200FF350,extended,AD09EBB8
+patch=1,EE,200FF354,extended,0C17A3C8
+patch=1,EE,200FF358,extended,00000000
+patch=1,EE,200FF35C,extended,08040967
+patch=1,EE,200FF360,extended,00000000
+
+// --- Offline Town Main ELF Hooks ---
+// Mode Select case 0 (Go To Town -> offline Minegarde) @ 0x0021D108 -> 0x000FF240
+patch=1,EE,2021D108,extended,0803FC90
+patch=1,EE,2021D10C,extended,00000000
+// Mode Select case 1 (Go To Town -> offline Minegarde) @ 0x0021D180 -> 0x000FF258
+patch=1,EE,2021D180,extended,0803FC96
+patch=1,EE,2021D184,extended,00000000
+// Post-Overlay-3 load -> patch hub for Minegarde Town @ 0x00102594 -> 0x000FF270
+patch=1,EE,20102594,extended,0803FC9C
+patch=1,EE,20102598,extended,00000000

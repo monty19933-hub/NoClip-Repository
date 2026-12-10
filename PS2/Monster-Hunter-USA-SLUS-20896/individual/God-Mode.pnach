@@ -1,0 +1,54 @@
+gametitle=Monster Hunter (USA) [SLUS-20896] [0EF16A99]
+
+[God Mode (Infinite HP & Stamina)]
+author=Antigravity
+description=Blocks all damage to the player (including one-shot fatal hits) and locks Current HP, Recoverable Red HP, and Stamina to their maximums every frame for infinite health and infinite sprinting.
+
+// --- God Mode Code Cave (0x000FF400..0x000FF490) ---
+patch=1,EE,200FF400,extended,86030302
+patch=1,EE,200FF404,extended,00110C00
+patch=1,EE,200FF408,extended,04200002
+patch=1,EE,200FF40C,extended,00000000
+patch=1,EE,200FF410,extended,00711821
+patch=1,EE,200FF414,extended,08158A2C
+patch=1,EE,200FF418,extended,00000000
+patch=1,EE,200FF41C,extended,3C080041
+patch=1,EE,200FF420,extended,91096751
+patch=1,EE,200FF424,extended,2D210004
+patch=1,EE,200FF428,extended,10200016
+patch=1,EE,200FF42C,extended,00000000
+patch=1,EE,200FF430,extended,00095080
+patch=1,EE,200FF434,extended,01495021
+patch=1,EE,200FF438,extended,000A5240
+patch=1,EE,200FF43C,extended,3C080040
+patch=1,EE,200FF440,extended,25087720
+patch=1,EE,200FF444,extended,010A4021
+patch=1,EE,200FF448,extended,85020792
+patch=1,EE,200FF44C,extended,18400006
+patch=1,EE,200FF450,extended,00000000
+patch=1,EE,200FF454,extended,2C4100FB
+patch=1,EE,200FF458,extended,10200003
+patch=1,EE,200FF45C,extended,00000000
+patch=1,EE,200FF460,extended,A5020302
+patch=1,EE,200FF464,extended,A5020790
+patch=1,EE,200FF468,extended,85020882
+patch=1,EE,200FF46C,extended,18400005
+patch=1,EE,200FF470,extended,00000000
+patch=1,EE,200FF474,extended,2C410259
+patch=1,EE,200FF478,extended,10200002
+patch=1,EE,200FF47C,extended,00000000
+patch=1,EE,200FF480,extended,A5020748
+patch=1,EE,200FF484,extended,0C08BBDC
+patch=1,EE,200FF488,extended,00000000
+patch=1,EE,200FF48C,extended,08043F2F
+patch=1,EE,200FF490,extended,00000000
+
+// --- God Mode Hooks ---
+// Core Overlay player damage block @ 0x005628A8 -> 0x000FF400 (guarded by unmodified 0x005628B0 == 0xA6030302)
+patch=1,EE,E0030302,extended,005628B0
+patch=1,EE,E002A603,extended,005628B2
+patch=1,EE,205628A8,extended,0803FD00
+patch=1,EE,205628AC,extended,00000000
+// Main ELF per-frame HP/RedHP/Stamina lock @ 0x0010FCB4 -> 0x000FF41C
+patch=1,EE,2010FCB4,extended,0803FD07
+patch=1,EE,2010FCB8,extended,00000000
