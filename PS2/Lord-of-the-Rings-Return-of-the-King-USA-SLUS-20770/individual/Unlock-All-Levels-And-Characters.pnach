@@ -1,0 +1,8 @@
+gametitle=The Lord of the Rings - The Return of the King (USA) [SLUS-20770] [4CE187F6]
+
+[Unlock All Levels & Characters]
+author=Antigravity
+description=Activates the game's built-in -unlockall flag so every mission on the World Map and every playable character is unlocked immediately for instant out-of-bounds exploration.
+
+// Built-in -unlockall global byte @ 0x0031A550 = 1 (read by 0x0025A7E0)
+patch=1,EE,0031A550,extended,00000001

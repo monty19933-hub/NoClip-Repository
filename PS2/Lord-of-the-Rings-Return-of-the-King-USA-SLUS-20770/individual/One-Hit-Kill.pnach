@@ -1,0 +1,27 @@
+gametitle=The Lord of the Rings - The Return of the King (USA) [SLUS-20770] [4CE187F6]
+
+[One-Hit Kill (Enemies)]
+author=Antigravity
+description=Any damaging hit dealt by a player immediately drops the enemy's HP to 0 (with normal death animations, XP, combo rating, and kill credit intact). Allies hit by enemies are not affected.
+
+// --- One-Hit Kill Code Cave (0x000FF3A0..0x000FF3D8) ---
+patch=1,EE,200FF3A0,extended,8463004C
+patch=1,EE,200FF3A4,extended,1860000A
+patch=1,EE,200FF3A8,extended,00000000
+patch=1,EE,200FF3AC,extended,10C00008
+patch=1,EE,200FF3B0,extended,00000000
+patch=1,EE,200FF3B4,extended,84C1007A
+patch=1,EE,200FF3B8,extended,24080063
+patch=1,EE,200FF3BC,extended,14280004
+patch=1,EE,200FF3C0,extended,00000000
+patch=1,EE,200FF3C4,extended,00001021
+patch=1,EE,200FF3C8,extended,080663B0
+patch=1,EE,200FF3CC,extended,00000000
+patch=1,EE,200FF3D0,extended,00431023
+patch=1,EE,200FF3D4,extended,080663B0
+patch=1,EE,200FF3D8,extended,00000000
+
+// --- One-Hit Kill Hook ---
+// ApplyDamage non-player branch @ 0x00198EB8 -> 0x000FF3A0
+patch=1,EE,20198EB8,extended,0803FCE8
+patch=1,EE,20198EBC,extended,00000000

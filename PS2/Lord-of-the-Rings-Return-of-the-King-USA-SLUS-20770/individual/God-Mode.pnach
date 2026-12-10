@@ -1,0 +1,39 @@
+gametitle=The Lord of the Rings - The Return of the King (USA) [SLUS-20770] [4CE187F6]
+
+[God Mode (Infinite HP & Missiles)]
+author=Antigravity
+description=Enables built-in global invulnerability (blocks all player damage), locks Player 1 and Player 2 health to maximum every frame, and grants infinite arrows/missiles.
+
+// --- God Mode Code Cave (0x000FF300..0x000FF360) ---
+patch=1,EE,200FF300,extended,27884638
+patch=1,EE,200FF304,extended,24090002
+patch=1,EE,200FF308,extended,8D0A0000
+patch=1,EE,200FF30C,extended,1140000E
+patch=1,EE,200FF310,extended,00000000
+patch=1,EE,200FF314,extended,8D420090
+patch=1,EE,200FF318,extended,1840000B
+patch=1,EE,200FF31C,extended,00000000
+patch=1,EE,200FF320,extended,91420634
+patch=1,EE,200FF324,extended,3442000C
+patch=1,EE,200FF328,extended,A1420634
+patch=1,EE,200FF32C,extended,8D4300D0
+patch=1,EE,200FF330,extended,10600005
+patch=1,EE,200FF334,extended,00000000
+patch=1,EE,200FF338,extended,84620048
+patch=1,EE,200FF33C,extended,18400002
+patch=1,EE,200FF340,extended,00000000
+patch=1,EE,200FF344,extended,AD420090
+patch=1,EE,200FF348,extended,2529FFFF
+patch=1,EE,200FF34C,extended,1520FFEE
+patch=1,EE,200FF350,extended,25080004
+patch=1,EE,200FF354,extended,0C09DAF0
+patch=1,EE,200FF358,extended,00000000
+patch=1,EE,200FF35C,extended,08096ACA
+patch=1,EE,200FF360,extended,00000000
+
+// --- God Mode Hooks ---
+// Built-in Global Invulnerability check @ 0x00245264 -> return 1
+patch=1,EE,20245264,extended,24020001
+// Per-frame Max HP & Infinite Missiles @ 0x0025AB20 -> 0x000FF300
+patch=1,EE,2025AB20,extended,0803FCC0
+patch=1,EE,2025AB24,extended,00000000

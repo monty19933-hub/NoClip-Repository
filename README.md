@@ -11,6 +11,7 @@ A curated collection of custom **No-Clip**, out-of-bounds exploration, and utili
 | Game | Region / ID / CRC | Included Cheats & Mods | Guide | Direct Download (All-in-One) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Monster Hunter** | USA (`SLUS-20896`, CRC `0EF16A99`) | No-Clip (Toggle & Fly), Go To Town Offline (Minegarde), God Mode, One-Hit Kill, Instant Quest Complete | [Guide & Individual Files](PS2/Monster-Hunter-USA-SLUS-20896/README.md) | [Download `SLUS-20896_0EF16A99.pnach`](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Monster-Hunter-USA-SLUS-20896/SLUS-20896_0EF16A99.pnach) |
+| **The Lord of the Rings: The Return of the King** | USA (`SLUS-20770`, CRC `4CE187F6`) | No-Clip (Toggle, Fly & Auto-Follow Camera), God Mode, One-Hit Kill, Instant Level Complete, Unlock All Levels & Characters | [Guide & Individual Files](PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/README.md) | [Download `SLUS-20770_4CE187F6.pnach`](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/SLUS-20770_4CE187F6.pnach) |
 
 ---
 
@@ -27,4 +28,19 @@ A curated collection of custom **No-Clip**, out-of-bounds exploration, and utili
 | **One-Hit Kill (Monsters)** | Any damaging hit drops any monster's HP to 0 while keeping death animations, carves, and boss scripts intact | Always active on quests | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Monster-Hunter-USA-SLUS-20896/individual/One-Hit-Kill.pnach) |
 | **Instant Quest Complete** | Triggers the official Quest Clear sequence and shortens the 60s clear timer to ~3.5s for fast area unlocking | `SELECT + L1 + R1` during a quest | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Monster-Hunter-USA-SLUS-20896/individual/Instant-Quest-Complete.pnach) |
 
-Full descriptions and installation steps: **[Monster Hunter (USA) Guide](PS2/Monster-Hunter-USA-SLUS-20896/README.md)**
+Full guide: **[Monster Hunter (USA) Guide](PS2/Monster-Hunter-USA-SLUS-20896/README.md)**
+
+---
+
+### The Lord of the Rings: The Return of the King (USA) — PS2 / PCSX2 (`SLUS-20770` / `4CE187F6`)
+
+| Cheat / Mod | What It Does | Controls | Download |
+| :--- | :--- | :--- | :--- |
+| **All-in-One Pack** *(Recommended)* | All 5 cheats in one file — toggle each one individually inside PCSX2's Cheats menu | See below | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/SLUS-20770_4CE187F6.pnach) |
+| **No-Clip (Toggle, Fly & Auto-Follow Camera)** | Disables gravity, walls, floors, enemy push, and frustum clamps; camera tracks you past spline limits | `L3+R3` (or `SELECT+L2+R2`) toggle · `L2` fly up · `L1+L2` fly down · `R1`/`R2` fast fly | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/No-Clip.pnach) |
+| **God Mode (Infinite HP & Missiles)** | Built-in global invulnerability, locks Player 1 & 2 health to max every frame, infinite arrows/missiles | Always active when enabled | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/God-Mode.pnach) |
+| **One-Hit Kill (Enemies)** | Any player hit kills enemies immediately (keeps animations, XP, and kill credit; allies safe) | Always active in levels | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/One-Hit-Kill.pnach) |
+| **Instant Level Complete** | Triggers the official Win Level sequence on demand with confirm chime | `SELECT + L1 + R1` in a level | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/Instant-Level-Complete.pnach) |
+| **Unlock All Levels & Characters** | Activates built-in `-unlockall` so every mission & character is unlocked immediately | Always active when enabled | [Download](https://raw.githubusercontent.com/monty19933-hub/NoClip-Repository/main/PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/individual/Unlock-All-Levels-And-Characters.pnach) |
+
+Full guide: **[The Lord of the Rings: The Return of the King (USA) Guide](PS2/Lord-of-the-Rings-Return-of-the-King-USA-SLUS-20770/README.md)**
